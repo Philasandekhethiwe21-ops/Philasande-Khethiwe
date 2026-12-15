@@ -220,6 +220,6 @@ All three files must be compiled together because both programs use the `Members
 
 ## 10. Author
 
-**Java Programming Group X**
+**Philasande Khethiwe**
 
 **GymFlex Motto:** *Fit for Life, Every Day!!*
